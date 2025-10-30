@@ -1,0 +1,302 @@
+{
+    "welcome": {
+        "title": "Welcome!"
+    },
+    "login": {
+        "subtitle": "Nongpanya want to help you!",
+        "loginButton": "Login",
+        "emailRequirement": "Please use your @ad.sit.kmutt.ac.th email address to access this system."
+    },
+    "dashboard": {
+        "title": "Medicine",
+        "currentStock": "Current Medicine Stock",
+        "topDispensed": "Top 5 All Time Dispensed Medicines",
+        "medicineId": "Medicine ID",
+        "image": "Image",
+        "name": "Name",
+        "inStock": "In Stock",
+        "actions": "Actions",
+        "add": "Add",
+        "edit": "Edit"
+    },
+    "form": {
+        "title": "Nongpanya",
+        "subtitle": "Your Friendly Medical Assistant",
+        "warning": "For mild symptoms only. If symptoms are severe or persist, please visit the HCU.",
+        "name": "Your Name",
+        "email": "Your Email",
+        "phone": "Your Phone",
+        "allergies": "Allergies (if any)",
+        "allergiesPlaceholder": "e.g., Penicillin, Aspirin",
+        "symptoms": "Select Your Symptoms",
+        "medicines": "Select Medicines",
+        "additionalNotes": "Additional Notes",
+        "additionalNotesPlaceholder": "Any other information you'd like to share...",
+        "termsAccept": "I accept the terms and conditions",
+        "submit": "Submit",
+        "pleaseAcceptTerms": "Please accept the terms and conditions.",
+        "invalidQR": "Invalid QR Code. Please try again.",
+        "limitReached": "You have reached the limit of submission.",
+        "submitError": "An error occurred while submitting your data. Please try again.",
+        "connectionError": "Unable to connect. Please check your internet connection and try again.",
+        "medicineUnavailable": "Some medicines are not available in stock. Please modify your selection and try again.",
+        "medicineUnavailableDetails": "The following medicines are out of stock:"
+    },
+    "terms": {
+        "title": "I accept the following terms and conditions:",
+        "warning1": "This system is a preliminary assistant and may contain errors. 🛑",
+        "warning2": "Using medication without consulting a doctor may affect your health or life. 💊",
+        "warning3": "I accept all risks that may arise from using this system.",
+        "warning4": "I waive the right to claim or sue the manufacturer or service provider for any damages in any case."
+    },
+    "result": {
+        "title": "Your Medications",
+        "subtitle": "Please read all instructions carefully",
+        "monthlyQuota": "Monthly Quota",
+        "used": "Used",
+        "remaining": "Remaining",
+        "resetsOn": "Resets on",
+        "quantity": "Quantity",
+        "instructions": "Instructions:",
+        "warnings": "Warnings:",
+        "sideEffects": "Side Effects:",
+        "representativeImage": "Representative image",
+        "emergencyTitle": "In case of emergency:",
+        "emergencyContact": "Contact HCU: 1234 or Visit nearest hospital",
+        "backToHome": "Back to Home",
+        "noMedicines": {
+            "title": "No Medicines Available",
+            "message": "We couldn't find any suitable medicines for your symptoms at this time.",
+            "reasons": {
+                "allergies": "Medicines were excluded due to your listed allergies",
+                "outOfStock": "Available medicines are currently out of stock",
+                "noMatch": "No medicines match your selected symptoms"
+            },
+            "backHome": "Back to Home"
+        }
+    },
+    "screen": {
+        "welcome": {
+            "title": "Nongpanya",
+            "subtitle": "Your Friendly Medical Assistant",
+            "pressToStart": "Press to Start",
+            "logout": "Logout"
+        },
+        "pin": {
+            "title": "Screen Access",
+            "subtitle": "Enter password for screen@mail.com",
+            "error": "Incorrect password. Please try again.",
+            "attempts": "attempts remaining",
+            "clear": "CLR",
+            "backspace": "⌫",
+            "enter": "Enter",
+            "authenticating": "Authenticating...",
+            "show": "Show",
+            "hide": "Hide",
+            "info": "This screen is for authorized personnel only",
+            "locked": {
+                "title": "System Locked",
+                "subtitle": "Please wait",
+                "message": "Too many failed attempts. Please wait."
+            }
+        },
+        "qrcode": {
+            "title": "Scan QR Code",
+            "subtitle": "To continue on your mobile device"
+        },
+        "giving": {
+            "title": "Dispensing Medicine",
+            "subtitle": "Please wait while we prepare your medication"
+        },
+        "complete": {
+            "title": "Thank You!",
+            "subtitle": "Please check your phone for medication instructions",
+            "message": "Your medicine has been dispensed successfully"
+        }
+    },
+    "loading": {
+        "title": "Processing...",
+        "subtitle": "Please wait while we analyze your symptoms",
+        "errors": {
+            "sendingData": "Error while sending data. Please try again.",
+            "serverError": "Server error",
+            "unknown": "Unknown error occurred",
+            "emptyResponse": "No response received from server",
+            "invalidResponse": "Invalid response format from server",
+            "invalidData": "Invalid data received",
+            "noMedicines": "No medicines available for your symptoms",
+            "unexpected": "An unexpected error occurred. Please try again.",
+            "connectionError": "Connection lost. Please check your internet connection and try again."
+        }
+    },
+    "homepage": {
+        "dashboard": "Dashboard",
+        "signOut": "Sign Out",
+        "monthlyQuota": "Monthly Quota",
+        "used": "Used",
+        "remaining": "Remaining",
+        "limit": "Monthly Limit",
+        "resetsOn": "Resets on",
+        "recentHistory": "Recent Request History",
+        "noHistory": "No requests found",
+        "code": "Code",
+        "symptoms": "Symptoms",
+        "medicines": "Medicines",
+        "status": "Status",
+        "date": "Date",
+        "actions": "Actions",
+        "view": "View",
+        "viewAllHistory": "View All History",
+        "back": "Back",
+        "searchPlaceholder": "Search by code...",
+        "all": "All",
+        "completed": "Completed",
+        "pending": "Pending",
+        "failed": "Failed",
+        "dateRange": "Date Range",
+        "startDate": "Start Date",
+        "endDate": "End Date",
+        "clearDates": "Clear Dates",
+        "notes": "Notes",
+        "allergies": "Allergies",
+        "availableMedicines": {
+            "title": "Available Medicines in Vending Machine",
+            "noMedicines": "No medicines currently available",
+            "available": "Available",
+            "outOfStock": "Out of Stock",
+            "clickForDetails": "Click for details",
+            "guidelines": {
+                "title": "Medicine Safety Guidelines",
+                "point1": "These medicines are for mild symptoms and short-term use only",
+                "point2": "Always read the medicine information carefully before use",
+                "point3": "Do not exceed the recommended dosage or duration",
+                "point4": "Consult a healthcare professional if symptoms persist or worsen"
+            },
+            "notice": {
+                "title": "Important Medical Notice",
+                "description": "The medicines shown here are available in our vending machine for common mild symptoms. This system is not a substitute for professional medical advice. For serious conditions, allergic reactions, or if symptoms persist, please seek immediate medical attention."
+            }
+        }
+    },
+    "medicineModal": {
+        "title": "Medicine Information",
+        "available": "Available",
+        "description": "Description",
+        "loading": "Loading medicine information...",
+        "generalGuidelines": {
+            "title": "General Usage Guidelines",
+            "point1": "Take as directed on the package or as advised by a healthcare professional",
+            "point2": "Do not exceed the recommended dosage",
+            "point3": "Store in a cool, dry place away from direct sunlight"
+        }
+    },
+    "userLog": {
+        "title": "User Logs",
+        "subtitle": "Monitor user activity and medicine dispensing history",
+        "totalLogs": "Total Logs",
+        "completed": "Completed",
+        "pending": "Pending",
+        "failed": "Failed",
+        "thisWeek": "This Week",
+        "filtersAndSearch": "Filters & Search",
+        "searchPlaceholder": "Search by name, email, or code...",
+        "all": "All",
+        "dateRange": "Date Range",
+        "to": "to",
+        "clearDates": "Clear Dates",
+        "userActivityLogs": "User Activity Logs",
+        "results": "results",
+        "noLogsFound": "No logs found",
+        "noLogsMessage": "Try adjusting your search criteria or date range",
+        "code": "Code",
+        "user": "User",
+        "symptoms": "Symptoms",
+        "medicines": "Medicines",
+        "notes": "Notes",
+        "status": "Status",
+        "date": "Date",
+        "actions": "Actions",
+        "view": "View",
+        "noNotes": "No notes",
+        "allergies": "Allergies",
+        "unknown": "Unknown"
+    },
+    "userLogDetail": {
+        "requestDetails": "Request Details",
+        "code": "Code",
+        "fullName": "Full Name",
+        "email": "Email",
+        "requestedAt": "Requested At",
+        "status": "Status",
+        "symptoms": "Symptoms",
+        "prescribedMedicines": "Prescribed Medicines",
+        "noDescriptionAvailable": "No description available",
+        "additionalNotes": "Additional Notes",
+        "allergies": "Allergies"
+    },
+    "symptoms": {
+        "diarrhea": "Diarrhea",
+        "bloating": "Bloating",
+        "headache": "Headache",
+        "fever": "Fever",
+        "toothache": "Toothache",
+        "menstrualPain": "Menstrual Pain",
+        "backShoulderMuscleJointPain": "Back/Shoulder/Muscle/Joint Pain",
+        "musclePain": "Muscle Pain",
+        "tremors": "Tremors (Parkinson's Disease)",
+        "smallWound": "Small Wound"
+    },
+    "detail": {
+        "1": "For adults and children over 12 years old.",
+        "2": "Take 3–4 capsules per dose, 3–4 times a day.",
+        "3": "Take this medicine at least 2 hours before or after other medications.",
+        "4": "Take every 4-6 hours.",
+        "5": "You can stop taking the medicine if symptoms improve.",
+        "6": "Do not take this medicine at the same time as other medications.",
+        "7": "If diarrhea does not improve within 2–3 days after taking the medicine, consult a doctor.",
+        "8": "Who have gastrointestinal conditions should consult a pharmacist before use.",
+        "9": "Stools may have dark color after taking activated charcoal.",
+        "10": "For some cases, allergic reactions may occur, such as rash, itching, swelling, difficulty breathing, or severe dizziness.",
+        "11": "Weight 34–50 kg: Take 1 tablet.",
+        "12": "Weight 51–67 kg: Take 1.5 tablets.",
+        "13": "Weight 68 kg and above: Take 2 tablets.",
+        "14": "Take every 6 hours as needed.",
+        "15": "Do not exceed 4 doses per day.",
+        "16": "Do not use this medicine continuously for more than 5 days.",
+        "17": "Avoid using this medicine together with other medications.",
+        "18": "Patients with liver disease should consult a doctor before using.",
+        "19": "If an allergic reaction occurs, consult a doctor immediately.",
+        "20": "Overdose may be life-threatening.",
+        "21": "For individuals aged over 16 years.",
+        "22": "Can be taken before or after meals.",
+        "23": "Take 2 tablets per dose, 3 times daily.",
+        "24": "You can stop taking the medicine if symptoms improve.",
+        "25": "Patients with liver, kidney, glaucoma, or urinary tract conditions should consult a pharmacist before use.",
+        "26": "Pregnant or breastfeeding women should consult a pharmacist before use.",
+        "27": "Do not take continuously for more than 3 days.",
+        "28": "May cause drowsiness.",
+        "29": "For some may have stomach discomfort.",
+        "30": "In case of allergy, symptoms may include dry mouth/throat, constipation, blurred vision, or palpitations.",
+        "31": "For individuals over 14 years old.",
+        "32": "Take 1 tablet every 6 hours.",
+        "33": "You can stop taking the medicine if symptoms improve.",
+        "34": "Do not take more than 3 doses per day.",
+        "35": "Those allergic to NSAIDs should consult a pharmacist before use.",
+        "36": "People with stomach or intestinal conditions should consult a pharmacist before use.",
+        "37": "Those with heart disease, kidney disease, or high blood pressure should consult a pharmacist before use.",
+        "38": "For some may have stomach irritation.",
+        "39": "If abdominal pain, nausea, vomiting, or palpitations occur, seek medical attention immediately.",
+        "40": "Clean the wound with saline solution or clean water.",
+        "41": "Dry the wound and clean around it with alcohol.",
+        "42": "Apply Betadine to the wound.",
+        "43": "Cover the wound with adhesive bandages.",
+        "44": "For external use only. Do not ingest."
+    },
+    "medicineDescription": {
+        "1": "Activated Charcoal 260 mg is used to treat diarrhea, bloating, and to absorb toxins in the digestive system.",
+        "2": "Paracetamol 500 mg is used to reduce fever and relieve general pain such as headaches. Suitable for adults and children aged 12 years and above.",
+        "3": "Orphenadrine 35 mg and Paracetamol 450 mg are used to relieve muscle pain in areas such as the neck, legs, and back caused by muscle tension or spasms.",
+        "4": "Mefenamic Acid 500 mg is used to relieve menstrual pain and other moderate pain such as toothache.",
+        "5": "A basic small wound cleaning kit includes iodine, alcohol, and adhesive bandages."
+    }
+}

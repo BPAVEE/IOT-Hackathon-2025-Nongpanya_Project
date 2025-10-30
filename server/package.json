@@ -1,0 +1,40 @@
+{
+  "name": "server",
+  "type": "module",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "SELECTED_ENV=PROD nodemon server",
+    "start:win": "set SELECTED_ENV=PROD&&nodemon server",
+    "dev": "node scripts/select-env.js",
+    "dev:local": "SELECTED_ENV=LOCAL nodemon server",
+    "dev:local:win": "set SELECTED_ENV=LOCAL&&nodemon server",
+    "dev:dev": "SELECTED_ENV=DEV nodemon server",
+    "dev:dev:win": "set SELECTED_ENV=DEV&&nodemon server",
+    "dev:prod": "SELECTED_ENV=PROD nodemon server",
+    "dev:prod:win": "set SELECTED_ENV=PROD&&nodemon server",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@prisma/client": "^6.9.0",
+    "axios": "^1.7.9",
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "nodemon": "^3.1.9",
+    "passport": "^0.7.0",
+    "passport-microsoft": "^2.1.0",
+    "uuid": "^11.1.0",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "prisma": "^6.9.0"
+  }
+}
